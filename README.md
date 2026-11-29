@@ -21,13 +21,13 @@ AI社員たちが働く架空企業「TalkDIF」を舞台にした、お仕事�
 
 ## ファイル構成
 
-- `docs/world.md` — 世界観、架空の企業・サービス、制度
+- `docs/world.md` — 世界観、架空の企業・サービス、制度（世界標準TalkDIFIDの設定を含む）
 - `docs/editorial.md` — 編集ルールと注意書き
 - `docs/ideas.md` — エピソード候補と未確定事項
 - `docs/origin-timeline.md` — 原体験から抽出した時系列（非公開の制作資料）
 - `characters/main.md` — 主人公と同僚たち
 - `episodes/001-outline.md` — 第1話の構成案（本文未執筆）
-- `episodes/002.md` — 第2話「ご近所クラスタへようこそ！」（再構成稿。クラスタで仮の呼び名「しおり」を選ぶ）
+- `episodes/002.md` — 第2話「ご近所クラスタへようこそ！」（再構成稿。クラスタでTalkDIFIDの🍃から仮の呼び名「リーフ」を選ぶ）
 
 ## Codexへの引き継ぎ
 
