@@ -23,6 +23,7 @@ AI社員たちが働く架空企業「TalkDIF」を舞台にした、お仕事�
 
 - `docs/world.md` — 世界観、架空の企業・サービス、制度（世界標準TalkDIFIDの設定を含む）
 - `docs/editorial.md` — 編集ルールと注意書き
+- `docs/riku-editorial-workflow.md` — RIKUによる第三者視点のレビュー・校正・校閲と作者推敲の試験運用案
 - `docs/ideas.md` — エピソード候補と未確定事項
 - `docs/origin-timeline.md` — 原体験から抽出した時系列（非公開の制作資料）
 - `characters/main.md` — 主人公と同僚たち
